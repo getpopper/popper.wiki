@@ -1,5 +1,3 @@
-# Getting Started
-
 This article gives a high-level description on how to get started with 
 The Popper Convention. It first describes the general workflow of 
 working with a Popper repository and later describes how to make use 
