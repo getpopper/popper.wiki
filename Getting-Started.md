@@ -30,7 +30,7 @@ so on and so forth. Our approach can be summarized as follows:
     assertions of the aver language on top of the newly obtained 
     results.
 
-For more details on each of this, refer to the [Popper Workflow] 
+For more details on each of this, refer to the [[Popper Workflow]] 
 article.
 
 # Paper Repository Scaffolding
