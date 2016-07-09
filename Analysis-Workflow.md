@@ -1,55 +1,86 @@
 # Popper for Data Science Papers
 
 The following describes in detail the series of steps required to 
-"popperize" a data science project. We assume:
+bootstrap a data science paper that follows the Popper convention 
+using the Popper-CLI tool. Popper in this scenario is followed so that 
+datasets are properly referenced and analysis scripts used to process 
+data (as well as any output data) are versioned and associated to the 
+manuscript. For more on the Popper convention, look at the 
+[[Intro-to-Popper]] article.
 
-  * Input data has been externally generated, i.e. dataset creation is 
-    not part of the project.
-  * Analysis runs on a single machine.
-
-Popper in this scenario is followed so that datasets are properly 
-referenced and analysis scripts used to process data (as well as any 
-output data) are versioned and associated to the manuscript.
-
-In this article we use LATeX, Docker, Datapackage and Jupyter, but any 
-of these can be swapped for equivalent tools. To learn more about how 
-to use other tools and how the Popper convention is 
-toolchain-agnostic, see [here]().
+While in this guide we use LATeX, Docker, dpm and Jupyter, any of 
+these can be swapped for equivalent tools. To learn more about how to 
+use other tools and how the Popper convention is toolchain-agnostic, 
+see [here](Intro-to-Popper/#tool-agnosticism).
 
 # Requirements
 
   * [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
   * [docker](https://docs.docker.com/engine/installation/)
-  * [popper-cli](https://github.com/srl/popper/releases)
+  * [popper-cli](https://github.com/systemslab/popper/releases)
 
 # Initialize a Popper Repository
+
+Our Popper-CLI tool assumes a git repository exists. To create one:
 
 ```bash
 mkdir mypaper
 cd mypaper
+git init
+echo "# My Paper Repo" > README.md
+git commit -m "First commit of my paper repo."
+```
+
+See 
+[here](https://help.github.com/articles/good-resources-for-learning-git-and-github/) 
+for a list of good resources for learning git. Once a git repo exists, 
+we can invoke the popper-cli tool:
+
+```bash
+cd mypaper
 popper init
 ```
 
-For more info on the folder structure of a Popper repo, see [here](). 
-This initializes a git repo if it doesn't exist.
+The above creates a `.popper.yml` file that contains configuration 
+options for the CLI tool. More info on the configuration options can 
+be found [here](). For an explanation on the folder structure of a 
+Popper repo, see [here]().
 
 # Adding a New Experiment
 
-To add an experiment:
-
-```bash
-popper experiment add jupyter-scipy myexperiment
-```
-
-The jupyter-scipy template has... . More templates can be shown by 
-doing:
+The Popper convention outlines how to make it practical to generate 
+reproducible experiments. As part of this project, we maintain a list 
+of experiment templates that have been "popperized" (see 
+[here](Intro-to-Popper) for an explanation of what constitutes a 
+Popper-compliant experiment). To see a list of available experiments:
 
 ```bash
 popper experiment list
 ```
 
-In this example, a dataset exist in the 
-`experiments/myexperiment/datasets` folder:
+In order to add a new experiment, we refer to a template and assign a 
+name to it. The general invocation form is the following:
+
+
+```bash
+popper experiment add <template> <experiment-name>
+```
+
+For example, assume we want to analyze data from an experiment in the 
+area of meteorological sciences (a template created as part of the 
+[Big Weather Web project](http://bigweatherweb.org)):
+
+```bash
+popper experiment jupyter-bww myexperiment
+```
+
+This data analysis experiment consists of one dataset and a jupyter 
+notebook ... In this example, a dataset exists in the 
+`experiments/myexperiment/datasets` folder
+
+For this experiment we assume that input data has been externally 
+generated, i.e. dataset creation is not part of the project. Also, the 
+analysis runs on a single machine.
 
 # Adding More Datasets
 
@@ -66,7 +97,7 @@ popper dataset add myexperiment http://motherlode.ucar.edu:8080/thredds/bww/
 By default, Popper uses follows the `datapackage` specification and 
 tools. Other domain-specific ones are available in
 
-# Generating Image files
+# Generating Image Files
 
 In Jupyter, one says:
 
@@ -81,11 +112,12 @@ available to it.
 
 After we're done with our experiment, we might want to document it and 
 add a paper. We'll use the generic `article` latex template (more 
-templates available [here]() or by doing `popper paper 
-list-templates`):
+templates available 
+[here](https://github.com/systemslab/popper-templates) or by doing 
+`popper paper list`):
 
 ```bash
-popper paper init latex
+popper paper add latex-ams
 ```
 
 Let's assume we will have a new section in the LATeX file called _My 
