@@ -76,8 +76,16 @@ popper experiment jupyter-bww myexperiment
 ```
 
 This data analysis experiment consists of one dataset and a jupyter 
-notebook ... In this example, a dataset exists in the 
-`experiments/myexperiment/datasets` folder
+notebook ... . To visualize this experimet:
+
+```bash
+cd experimetns/myexperiment
+./visualize
+```
+
+The above opens a browser and points it to the notebook. In this
+example, a dataset exists in the `experiments/myexperiment/datasets`
+folder.
 
 For this experiment we assume that input data has been externally 
 generated, i.e. dataset creation is not part of the project. Also, the 
