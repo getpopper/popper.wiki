@@ -1,11 +1,11 @@
 # Popper for Data Science Papers
 
-The following describes in detail the series of steps required to 
+The following describes a series of steps to 
 bootstrap a data science paper that follows the Popper convention 
 using the Popper-CLI tool. Popper in this scenario is followed so that 
 datasets are properly referenced and analysis scripts used to process 
-data (as well as any output data) are versioned and associated to the 
-manuscript. For more on the Popper convention, look at the 
+data (as well as any output data) are versioned and associated to an
+article. For more on the Popper convention, look at the 
 [[Intro-to-Popper]] article.
 
 While in this guide we use LATeX, Docker, dpm and Jupyter, any of 
@@ -42,14 +42,15 @@ popper init
 ```
 
 The above creates a `.popper.yml` file that contains configuration 
-options for the CLI tool. More info on the configuration options can 
+options for the CLI tool. This file has to be included in the git repository.
+More information on the configuration options can 
 be found [here](). For an explanation on the folder structure of a 
 Popper repo, see [here]().
 
 # Adding a New Experiment
 
 The Popper convention outlines how to make it practical to generate 
-reproducible experiments. As part of this project, we maintain a list 
+reproducible experiments. As part of our effort, we maintain a list 
 of experiment templates that have been "popperized" (see 
 [here](Intro-to-Popper) for an explanation of what constitutes a 
 Popper-compliant experiment). To see a list of available experiments:
