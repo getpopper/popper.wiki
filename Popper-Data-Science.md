@@ -5,13 +5,12 @@ bootstrap a data science paper that follows the Popper convention
 using the Popper-CLI tool. Popper in this scenario is followed so that 
 datasets are properly referenced and analysis scripts used to process 
 data (as well as any output data) are versioned and associated to an
-article. For more on the Popper convention, look at the [[Intro to 
-Popper]] article.
+article. For more on the Popper convention, look at the [[Intro to Popper]] article.
 
 While in this guide we use LATeX, Docker, dpm and Jupyter, any of 
 these can be swapped for equivalent tools. To learn more about how to 
 use other tools and how the Popper convention is toolchain-agnostic, 
-see [here](Intro-to-Popper/#popper-compliant-tools).
+see [here](https://github.com/systemslab/popper/wiki/Intro-to-Popper#popper-compliant-tools).
 
 # Requirements
 
@@ -51,7 +50,7 @@ folder structure of a Popper repo, see [here](getting-started).
 The Popper convention outlines how to make it practical to generate 
 reproducible experiments. As part of our effort, we maintain a list 
 of experiment templates that have been "popperized" (see 
-[here](Intro-to-Popper#popper-compliant-experiments) for an 
+[here](https://github.com/systemslab/popper/wiki/Intro-to-Popper#popper-compliant-experiments) for an 
 explanation of what constitutes a Popper-compliant experiment). To see 
 a list of available experiments:
 
