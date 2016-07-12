@@ -198,7 +198,7 @@ cd paper
 ./build
 ```
 
-# Documenting Changes to Experiment
+# Documenting Changes to Experiments
 
 The paper repository is the analogy to the lab notebook in 
 experimental science. There are many ways in which these changes can 
