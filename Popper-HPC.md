@@ -1,4 +1,4 @@
-# Popper for Distributed Systems Papers
+# Popper for HPC papers
 
 **TODO**: We show Spack/slurm template and visualize in Paraview. The 
 experiment is a mini-app or an algorithm from the 
