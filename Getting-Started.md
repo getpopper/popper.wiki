@@ -55,7 +55,7 @@ tool makes it easy to retrieve templates and add them to a paper
 repository. The following is a list of guides on how to "popperize" 
 papers in some particular domains:
 
-  * [Data Science Papers](Popper-Data-Science)
+  * [Data Science](Popper-Data-Science)
   * [Distributed Systems](Popper-Distributed-Systems)
   * [High-performance Computing (HPC)](Popper-HPC)
   * [Games and Playable Media](Popper-Gaming)
