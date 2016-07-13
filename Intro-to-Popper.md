@@ -7,9 +7,9 @@ is rarely done and, if done, usually in an ad-hoc way (an actual
 notebook or a text file).](figures/workflow.png)
 
 Although there are some projects or papers that don't fit this 
-description we focus on this one since it covers a large portion of 
+description we focus on this model since it covers a large portion of 
 experiments out there. The implementation and documentation of an 
-experiment, is commonly done in a ad-hoc way (custom bash scripts, 
+experiment, is commonly done in an ad-hoc way (custom bash scripts, 
 storing in local archives, etc.).
 
 The idea behind Popper is simple: make an article self-contained by 
@@ -31,18 +31,18 @@ goals for this convention:
  2. It should abstract the underlying technologies.
 
 If, from an article's inception, researchers make use of the DevOps 
-toolbox (make use of version-control systems, lightweight OS-level 
+toolbox (e.g., version-control systems, lightweight OS-level 
 virtualization, automated multi-node orchestration, continuous 
 integration and web-based data visualization), then re-executing and 
 validating an experiment becomes practical.
 
 # Popper-compliant Experiments
 
-We say that an experiment is Popper-compliant if it its code, 
-orchestration, dependencies, results, parametrization and validation 
-self-contained. By self-contained, we mean available in a code 
+We say that an experiment is Popper-compliant if its code, 
+orchestration, dependencies, results, parameterization and validation 
+are self-contained. By self-contained, we mean available in a code 
 repository with dependencies available in artifact and data 
-repositories. If resources are available, we can execute the a 
+repositories. If resources are available, we can execute a 
 Popper-compliant (or "popperized") experiment can be executed in its 
 entirety. Additionally, the commit log becomes the lab notebook, which 
 makes the history of changes made to it available to readers, an 
@@ -77,7 +77,7 @@ Examples of non-popperizable tools:
     newer version of figures or tables (in the same way that, e.g. 
     LATeX can).
   * Virtualbox: While it is possible to automate operations, doing so 
-    its cumbersome. A more general solution is Vagrant, which makes 
+    is cumbersome. A more general solution is Vagrant, which makes 
     automating VMs much easier.
   * Google Spreadsheets: Google provides an API and allows the 
     automation of spreadsheets using this API. Compare this against 
