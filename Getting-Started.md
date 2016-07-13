@@ -5,7 +5,7 @@ article. The general repository structure is simple: a `paper` and an
 `experiments` folder on the root of the project with one subfolder per 
 experiment. Both, article and experiments, if Popper-compliant, can be 
 automatically generated and executed, respectively. For an example of 
-how a Popper repo looks like, we show one that makes use of Docker, 
+what a Popper repo looks like, we show one that makes use of Docker, 
 Ansible, and Jupyter for an experiment, and Markdown for the 
 manuscript:
 
@@ -38,7 +38,7 @@ that makes use of Docker to obtain the binary dependencies. The
 results are stored in a `.csv` file and analyzed/graphed using Jupyter 
 (`notebook.ipynb` file). The experiment parameters (to Ansible) are 
 provided in the `parameters` file. The `run.sh` script executes the 
-experiment (invokes Ansible) while the `visualize.sh` one instantiates 
+experiment (invokes Ansible) while the `visualize.sh` script instantiates 
 a Jupyter server and opens a browser to interact with the notebook in 
 real-time. At the end of the execution of the experiment, the figure 
 (`an-experiment-result.png`) is regenerated. The article is written in 
