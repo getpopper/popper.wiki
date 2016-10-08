@@ -1,5 +1,67 @@
 # Popper for HPC papers
 
-**TODO**: We show Spack/slurm template and visualize in Paraview. The 
-experiment is a mini-app or an algorithm from the 
-[algowiki](http://algowiki-project.org/en/Open_Encyclopedia_of_Parallel_Algorithmic_Features)
+We describe how to use Popper in high performance computing (HPC) 
+scenarios. A typical experiment in HPC assumes many things from the 
+environment: an NFS mount point available in compute nodes, a batch 
+scheduler, applications installed/compiled directly on the host (i.e. 
+without any type of virtualization), among others. In this case, 
+Popper is followed to record the scripts used to compile, install and 
+run the experiment, as well as analyze its results.
+
+Dependencies:
+  * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+  * [Spack](https://github.com/llnl/spack/)
+  * [Docker](https://docs.docker.com/engine/installation/)
+
+We assume that the `$HOME/mypaper` folder is available in the users' 
+laptop as well as to the nodes in the cluster.
+
+# Adding the experiment
+
+We have several experiments available via the Popper-CLI tool (one 
+from our [templates 
+repository](https://github.com/systemslab/popper-templates)). Assuming 
+the repo has been initialized (see here for [how to do 
+this](Popper-Data-Science#initialize-a-popper-repository)), we can see 
+the list of experiments by doing:
+
+```bash
+$ cd $HOME/mypaper
+$ popper experiment list
+```
+
+In this example we'll make use of the 
+[`mpip`](https://github.com/systemslab/popper-templates/tree/master/experiments/mpip) 
+experiment:
+
+```bash
+$ popper experiment add mpip mpip-lulesh
+
+$ ls experiments/mpip-lulesh
+total 16K
+-rwxr-x--- 1 ivo ivo  157 Oct  5 10:35 analyze.sh
+-rwxr-x--- 1 ivo ivo  253 Oct  5 10:35 install.sh
+drwxrwx--- 2 ivo ivo 4.0K Oct  5 10:35 results/
+-rwxr-x--- 1 ivo ivo  325 Oct  5 10:35 run.sh
+```
+
+The experiment corresponds to an execution of the 
+[LULESH](https://codesign.llnl.gov/lulesh.php) MPI [proxy 
+application](http://www.lanl.gov/projects/codesign/proxy-apps/assets/docs/proxyapps_strategy.pdf)
+compiled against [mpiP](http://mpip.sourceforge.net/). The experiment 
+consists of three scripts `install.sh` installs the dependencies via 
+[`spack`](https://github.com/llnl/spack/); `run.sh` executes the app; 
+and `analyze.sh` post-process the results that are gathered by `mpiP`.
+
+Since `spack` installs dependencies from source, the `install.sh` 
+script should be executed in a node with the same architecture as the 
+one of the compute nodes where LULESH will run (e.g. in a "head" node 
+of the machine). The `run.sh` script is passed to the batch scheduler, 
+which is SLURM in this case. Once the experiment finishes, `mpiP` 
+places a text file in the `results/` folder (a text file file ending 
+in `.mpiP`) that contains MPI runtime metrics. The `analyze.sh` script 
+launches a [Jupyter](http://jupyter.org/) notebook server (using 
+Docker) that analyzes the output of `mpiP` and generates a graph 
+summarizing MPI statistics. To see an example of how the notebook 
+looks see 
+[here](https://github.com/systemslab/popper-templates/blob/master/experiments/mpip/results/notebook.ipynb).
