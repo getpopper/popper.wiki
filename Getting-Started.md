@@ -57,5 +57,5 @@ papers in some particular domains:
 
   * [Data Science](Popper-Data-Science)
   * [Distributed Systems](Popper-Distributed-Systems)
-  * [High-performance Computing (HPC)](Popper-HPC)
+  * [High Performance Computing (HPC)](Popper-HPC)
   * [Games and Playable Media](Popper-Gaming)
