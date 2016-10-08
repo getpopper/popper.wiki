@@ -56,6 +56,8 @@ repository. The following is a list of guides on how to "popperize"
 papers in some particular domains:
 
   * [Data Science](Popper-Data-Science)
-  * [Distributed Systems](Popper-Distributed-Systems)
   * [High Performance Computing (HPC)](Popper-HPC)
+<!--
+  * [Distributed Systems](Popper-Distributed-Systems)
   * [Games and Playable Media](Popper-Gaming)
+ -->
