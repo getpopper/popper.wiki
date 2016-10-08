@@ -19,12 +19,12 @@ runs.
 
 # Adding the experiment
 
-We have several experiments available via the Popper-CLI tool (one 
-from our [templates 
+We have several experiments available via the Popper-CLI tool 
+(obtained from the [templates 
 repository](https://github.com/systemslab/popper-templates)). Assuming 
-the repo has been initialized (see here for [how to do 
-this](Popper-Data-Science#initialize-a-popper-repository)), we can see 
-the list of experiments by doing:
+the repo has been initialized (see [here 
+this](Popper-Data-Science#initialize-a-popper-repository)), we can 
+show the list of available experiments by doing:
 
 ```bash
 $ cd $HOME/mypaper
@@ -50,8 +50,8 @@ The experiment corresponds to an execution of the
 [LULESH](https://codesign.llnl.gov/lulesh.php) MPI [proxy 
 application](http://www.lanl.gov/projects/codesign/proxy-apps/assets/docs/proxyapps_strategy.pdf)
 compiled against [mpiP](http://mpip.sourceforge.net/). The experiment 
-consists of three scripts `install.sh` installs the dependencies via 
-[`spack`](https://github.com/llnl/spack/); `run.sh` executes the app; 
+consists of three scripts: `install.sh` installs the dependencies via 
+[`spack`](https://github.com/llnl/spack/); `run.sh` executes LULESH; 
 and `analyze.sh` post-process the results that are gathered by `mpiP`.
 
 Since `spack` installs dependencies from source, the `install.sh` 
