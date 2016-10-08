@@ -14,7 +14,8 @@ Dependencies:
   * [Docker](https://docs.docker.com/engine/installation/)
 
 We assume that the `$HOME/mypaper` folder is available in the users' 
-laptop as well as to the nodes in the cluster.
+laptop as well as on the nodes of the machine where the experiment 
+runs.
 
 # Adding the experiment
 
