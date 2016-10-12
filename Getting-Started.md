@@ -56,7 +56,7 @@ repository.
 
 # Guides and Examples
 
-The following is a list of guides on how to "popperize" papers in some
+The following is a list of guides on how to "popperize" papers in some 
 specific domains:
 
   * [Starting from scratch](Popper-From-Scratch)
@@ -68,4 +68,5 @@ specific domains:
   * [Games and Playable Media](Popper-Gaming)
  -->
 
-Examples of "popperized" papers can be found [here](Popper-Examples)
+A list of "popperized" papers (submitted for publication) can be found 
+[here](Popper-Examples)
