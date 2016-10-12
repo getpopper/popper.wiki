@@ -59,6 +59,7 @@ repository.
 The following is a list of guides on how to "popperize" papers in some
 specific domains:
 
+  * [Starting from scratch](Popper-From-Scratch)
   * [Data Science](Popper-Data-Science)
   * [High Performance Computing (HPC)](Popper-HPC)
 
