@@ -12,6 +12,7 @@ area.
 
   * https://github.com/ivotron/bams-popper
 
+<!--
 # HPC
 
 **TODO**
@@ -19,4 +20,4 @@ area.
 # Games and Playable Media
 
 **TODO**
-
+-->
