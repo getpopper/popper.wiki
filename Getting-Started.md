@@ -52,8 +52,12 @@ Templates](https://github.com/systemslab/popper-templates) repository.
 The sample experiment shown above can be found [here](). The 
 [Popper-CLI](https://github.com/systemslab/popper/tree/master/popper) 
 tool makes it easy to retrieve templates and add them to a paper 
-repository. The following is a list of guides on how to "popperize" 
-papers in some particular domains:
+repository.
+
+# Guides and Examples
+
+The following is a list of guides on how to "popperize" papers in some
+specific domains:
 
   * [Data Science](Popper-Data-Science)
   * [High Performance Computing (HPC)](Popper-HPC)
@@ -62,3 +66,5 @@ papers in some particular domains:
   * [Distributed Systems](Popper-Distributed-Systems)
   * [Games and Playable Media](Popper-Gaming)
  -->
+
+Examples of "popperized" papers can be found [here](Popper-Examples)
