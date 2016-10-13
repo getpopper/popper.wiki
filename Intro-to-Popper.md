@@ -1,8 +1,8 @@
-A very common workflow for experiments with a computational component 
-is the one shown below. Although there are some projects or papers 
-that don't fit this description we focus on this model since it covers 
-a large portion of experiments out there. The implementation and 
-documentation of an experiment, is commonly done in an ad-hoc way 
+A common generic workflow for experiments with a computational 
+component is the one shown below. Although there are some projects or 
+papers that don't fit this description we focus on this model since it 
+covers a large portion of experiments out there. The implementation 
+and documentation of an experiment, is commonly done in an ad-hoc way 
 (custom bash scripts, storing in local archives, etc.).
 
 ![Experimentation Workflow. The analogy of a lab notebook in 
@@ -12,8 +12,8 @@ notebook or a text file).](figures/workflow.png)
 
 The idea behind Popper is simple: make an article self-contained by 
 including in a code repository the manuscript along with every 
-experiment's code, orchestration, inputs, validation, parametrization 
-and results. To this end we propose leveraging state-of-the-art 
+experiment's code, orchestration, inputs, parametrization, results and 
+validation. To this end we propose leveraging state-of-the-art 
 technologies and applying a DevOps approach to the "implementation" of 
 an article.
 
@@ -24,7 +24,8 @@ of an experimentation workflow to the engineering best-practices that
 are commonly applied in open-source software projects. There are three 
 main goals for this convention:
 
- 1. Clearly benefit individual researcher by improving productivity.
+ 1. Clearly benefit the individual researcher by improving 
+    productivity.
  2. It should be usable in as many research projects as possible, 
     regardless of their domain.
  3. It should abstract the underlying technologies.
