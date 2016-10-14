@@ -213,4 +213,11 @@ tips:
     changes to the experiment, or the new results being added to the 
     repository.
 
-For examples of popperized repositories, see [here](Popper-Examples).
+For examples of Popperized repositories, see [here](Popper-Examples). 
+We are currently working with researchers in this domain to include 
+more experiments to our [templates 
+repository](https://github.com/systemslab/popper-templates). If you 
+are interested in contributing one but are not certain on how to 
+start, please feel free to [email us](ivo@cs.ucsc.edu), 
+[chat](https://gitter.im/systemslab/popper) or [open an 
+issue](https://github.com/systemslab/popper-templates/issues/new)

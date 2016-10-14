@@ -66,3 +66,11 @@ Docker) that analyzes the output of `mpiP` and generates a graph
 summarizing MPI statistics. To see an example of how the notebook 
 looks see 
 [here](https://github.com/systemslab/popper-templates/blob/master/experiments/mpip/results/notebook.ipynb).
+
+We are currently working with researchers in this domain to include 
+more experiments to our [templates 
+repository](https://github.com/systemslab/popper-templates). If you 
+are interested in contributing one but are not certain on how to 
+start, please feel free to [email us](ivo@cs.ucsc.edu), 
+[chat](https://gitter.im/systemslab/popper) or [open an 
+issue](https://github.com/systemslab/popper-templates/issues/new)
