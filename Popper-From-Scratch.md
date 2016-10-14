@@ -10,7 +10,7 @@ decide which tools we will use for each of the components of the
 workflow. A concrete list of steps that we follow:
 
  1. Decide how to package the code.
- 2. Choose a tool to script the experiment.
+ 2. Write the experiment steps in a script.
  3. For big input/output datasets, codify their management.
  4. Script the analysis and visualization of results.
  5. Specify the validation criteria and codify it if possible.
@@ -26,8 +26,10 @@ already "Popperized" explorations, take a look at
 
 The first thing is to create the repository that will hold all the 
 experiment assets. Any version-control tool can serve this purpose. We 
-recommend using git or mercurial, mainly since these have services. To 
-create a repository using Git:
+recommend using Git or Mercurial, mainly because these have web 
+interfaces that are popular and easy to use (e.g. 
+[Github](https://github.com), [GitLab](https://gitlab.com/explore) or 
+[Bitbucket](https://bitbucket.org)). To create a repository using Git:
 
 ```bash
 mkdir mypaper
