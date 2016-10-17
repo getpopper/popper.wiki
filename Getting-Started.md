@@ -11,6 +11,7 @@ is a list of examples on how to bootstrap a Popper project
 
   * [Data Science](Popper-Data-Science)
   * [High Performance Computing (HPC)](Popper-HPC)
+  * [Mathematical Sciences](Popper-Math-Science)
 
 <!--
   * [Distributed Systems](Popper-Distributed-Systems)
