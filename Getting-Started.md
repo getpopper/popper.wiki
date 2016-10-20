@@ -1,4 +1,4 @@
-_Popper_ is a convention for organizing an article's artifacts 
+_Popper_ is a convention for organizing an academic article's artifacts 
 following a DevOps approach. For a high-level description on Popper, 
 check the [[Intro to Popper]].
 
