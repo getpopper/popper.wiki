@@ -70,19 +70,6 @@ universal. We generally require tools to have two basic properties:
     human-readable script (or asset ID), the tool should be able to 
     act upon it.
 
-Examples of non-popperizable tools:
-
-  * MS Word: to the best of our knowledge, it is not possible to have 
-    a document and invoke Word so that it updates the document with 
-    newer version of figures or tables (in the same way that, e.g. 
-    LATeX can).
-  * Virtualbox: While it is possible to automate operations, doing so 
-    is cumbersome. A more general solution is Vagrant, which makes 
-    automating VMs much easier.
-  * Google Spreadsheets: Google provides an API and allows the 
-    automation of spreadsheets using this API. Compare this against 
-    the scriptability of Jupyter Notebooks.
-
 The notion of Popper-compliance closely resembles the high-level 
 guidelines of the [Twelve-Factor App](http://12factor.net/), 
 re-purposed for an academic setting, i.e. we aim for the 
