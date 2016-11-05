@@ -21,4 +21,4 @@ is a list of examples on how to bootstrap a Popper project
 A list of Popperized papers that have been submitted for publication 
 can be found [here](Popper-Examples).
 
-This project is supported in part by the National Science Foundation (award# 1450488), the Center for Research in Open Source Software (cross.ucsc.edu), Sandia National Laboratories, and Lawrence Livermore National Laboratory.
+This project is supported in part by the National Science Foundation ([award #1450488](http://bigweatherweb.org)), the [Center for Research in Open Source Software](http://cross.ucsc.edu) (CROSS), Sandia National Laboratories, and Lawrence Livermore National Laboratory.
