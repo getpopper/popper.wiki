@@ -20,7 +20,7 @@ for Popper:
     strict set of tools, making it possible to apply it on multiple 
     toolchains.
 
-# Experimentation Workflows Through a DevOps Glass
+# A DevOps Approach to Carrying Out Experiments
 
 A common generic workflow for experiments with a computational 
 component is the one shown below. Although there are some projects or 
