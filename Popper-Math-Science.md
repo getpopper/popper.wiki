@@ -18,10 +18,10 @@ Dependencies:
 
 We have several experiments available via the Popper-CLI tool 
 (obtained from the [templates 
-repository](https://github.com/systemslab/popper-templates)). Assuming 
-the repo has been initialized (see [here 
-this](Popper-Data-Science#initialize-a-popper-repository)), we can 
-show the list of available experiments by doing:
+repository](https://github.com/systemslab/popper)). Assuming the repo 
+has been initialized (see 
+[here](Popper-Data-Science#initialize-a-popper-repository) for how 
+to), we can show the list of available experiments by doing:
 
 ```bash
 $ cd $HOME/mypaper
@@ -29,7 +29,7 @@ $ popper experiment list
 ```
 
 In this example we'll make use of the 
-[`blis`](https://github.com/systemslab/popper-templates/tree/master/experiments/blis) 
+[`blis`](https://github.com/systemslab/popper/tree/master/experiments/blis) 
 experiment:
 
 ```bash
@@ -65,12 +65,12 @@ original paper. The `analyze.sh` script launches a
 [Jupyter](http://jupyter.org/) notebook server (using Docker) that 
 executes this scripts and generates the graphs. To see an example of 
 how the notebook looks see 
-[here](https://github.com/systemslab/popper-templates/blob/master/experiments/blis/results/visualize.ipynb).
+[here](https://github.com/systemslab/popper/blob/master/experiments/blis/results/visualize.ipynb).
 
 We are currently working with researchers in this domain to include 
 more experiments to our [templates 
-repository](https://github.com/systemslab/popper-templates). If you 
-are interested in contributing one but are not certain on how to 
-start, please feel free to [email us](ivo@cs.ucsc.edu), 
+repository](https://github.com/systemslab/popper). If you are 
+interested in contributing one but are not certain on how to start, 
+please feel free to [email us](ivo@cs.ucsc.edu), 
 [chat](https://gitter.im/systemslab/popper) or [open an 
-issue](https://github.com/systemslab/popper-templates/issues/new)
+issue](https://github.com/systemslab/popper/issues/new).

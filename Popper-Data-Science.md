@@ -168,10 +168,10 @@ cd myexperiment
 After we're done with our experiment, we might want to document it and 
 add a paper. We can use the generic `article` latex template or other 
 more domain-specific one (available 
-[here](https://github.com/systemslab/popper-templates)). To display 
-the available templates we do `popper paper list`. In this example 
-we'll use the latex template for articles that appear in the [Bulletin 
-of the American meteorological Society 
+[here](https://github.com/systemslab/popper)). To display the 
+available templates we do `popper paper list`. In this example we'll 
+use the latex template for articles that appear in the [Bulletin of 
+the American meteorological Society 
 (BAMS)](http://journals.ametsoc.org/loi/bams):
 
 ```bash
@@ -216,8 +216,8 @@ tips:
 For examples of Popperized repositories, see [here](Popper-Examples). 
 We are currently working with researchers in this domain to include 
 more experiments to our [templates 
-repository](https://github.com/systemslab/popper-templates). If you 
-are interested in contributing one but are not certain on how to 
-start, please feel free to [email us](ivo@cs.ucsc.edu), 
+repository](https://github.com/systemslab/popper). If you are 
+interested in contributing one but are not certain on how to start, 
+please feel free to [email us](ivo@cs.ucsc.edu), 
 [chat](https://gitter.im/systemslab/popper) or [open an 
-issue](https://github.com/systemslab/popper-templates/issues/new)
+issue](https://github.com/systemslab/popper/issues/new).

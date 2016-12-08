@@ -77,7 +77,7 @@ package it. For example, in [this](Popper-Math-Science) experiment we
 make use of [a library](https://github.com/flame/blis) by creating a 
 [Docker image](https://github.com/ivotron/docker-blis) that we 
 reference in the [experiment 
-script](https://github.com/systemslab/popper-templates/blob/master/experiments/blis/run.sh).
+script](https://github.com/systemslab/popper/blob/master/templates/experiments/blis/run.sh).
 
 The main goal of the packaging step is to end up with a "black box" 
 that we use as part of our experiment. We pass it experiment 
@@ -95,7 +95,7 @@ Our goal is to codify the series of steps that are taken as part of
 the experiment. For experiments that run in a local machine, 
 [`bash`](https://www.gnu.org/software/bash/) is sufficient (see 
 example 
-[here](https://github.com/systemslab/popper-templates/blob/master/experiments/mpip/run.sh)). 
+[here](https://github.com/systemslab/popper/blob/master/templates/experiments/mpip/run.sh)). 
 For multi-node experiments, a tool like 
 [Ansible](https://github.com/ansible/ansible) can be used to 
 orchestrate the experiment (see example 
@@ -130,7 +130,7 @@ such as [Jupyter](http://jupter.org),
 [Zeppelin](http://zeppelin.apache.org/), 
 [Beaker](http://beakernotebook.com/), among others. For an example of 
 an experiment using a notebook, see 
-[here](https://github.com/systemslab/popper-templates/blob/master/experiments/blis/results/visualize.ipynb).
+[here](https://github.com/systemslab/popper/blob/master/templates/experiments/blis/results/visualize.ipynb).
 
 An alternative to notebooks is to use sites such as 
 [Plot.ly](https://plot.ly/) or 

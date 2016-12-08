@@ -77,10 +77,10 @@ applying the same model of development in OSS (fork, make changes,
 publish new findings).
 
 A list of popperized experiments is available in the [Popper 
-Templates](https://github.com/systemslab/popper-templates) repository. 
-See [below](#popper-templates-and-the-popper-cli-tool) for how to use 
-the Popper-CLI tool to easily explore the templates repository and add 
-experiments to a paper repository.
+Templates](https://github.com/systemslab/popper/master/tree/templates) 
+repository. See [below](#popper-templates-and-the-popper-cli-tool) for 
+how to use the Popper-CLI tool to easily explore the templates 
+repository and add experiments to a paper repository.
 
 # Popper-compliant Tools
 
@@ -148,8 +148,7 @@ PDF when the `paper/build.sh` script is invoked.
 Popper can be applied to other toolchains, not just the ones used in 
 this example. A list of "popperized" experiment and manuscript 
 templates is available in the [Popper 
-Templates](https://github.com/systemslab/popper-templates) repository. 
-The 
+Templates](https://github.com/systemslab/popper) repository. The 
 [Popper-CLI](https://github.com/systemslab/popper/tree/master/popper) 
 tool makes it easy to retrieve templates and add them to a paper 
 repository.

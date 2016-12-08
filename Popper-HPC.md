@@ -21,8 +21,8 @@ runs.
 
 We have several experiments available via the Popper-CLI tool 
 (obtained from the [templates 
-repository](https://github.com/systemslab/popper-templates)). Assuming 
-the repo has been initialized (see [here 
+repository](https://github.com/systemslab/popper)). Assuming the repo 
+has been initialized (see [here 
 this](Popper-Data-Science#initialize-a-popper-repository)), we can 
 show the list of available experiments by doing:
 
@@ -32,7 +32,7 @@ $ popper experiment list
 ```
 
 In this example we'll make use of the 
-[`mpip`](https://github.com/systemslab/popper-templates/tree/master/experiments/mpip) 
+[`mpip`](https://github.com/systemslab/popper/tree/master/templates/experiments/mpip) 
 experiment:
 
 ```bash
@@ -65,12 +65,12 @@ launches a [Jupyter](http://jupyter.org/) notebook server (using
 Docker) that analyzes the output of `mpiP` and generates a graph 
 summarizing MPI statistics. To see an example of how the notebook 
 looks see 
-[here](https://github.com/systemslab/popper-templates/blob/master/experiments/mpip/results/notebook.ipynb).
+[here](https://github.com/systemslab/popper/blob/master/templates/experiments/mpip/results/notebook.ipynb).
 
 We are currently working with researchers in this domain to include 
 more experiments to our [templates 
-repository](https://github.com/systemslab/popper-templates). If you 
-are interested in contributing one but are not certain on how to 
-start, please feel free to [email us](ivo@cs.ucsc.edu), 
+repository](https://github.com/systemslab/popper). If you are 
+interested in contributing one but are not certain on how to start, 
+please feel free to [email us](ivo@cs.ucsc.edu), 
 [chat](https://gitter.im/systemslab/popper) or [open an 
-issue](https://github.com/systemslab/popper-templates/issues/new)
+issue](https://github.com/systemslab/popper/issues/new).
