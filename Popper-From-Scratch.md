@@ -126,7 +126,7 @@ logic of the experiment from those that add new results.
 
 Visualizing and analyzing output data should be done with tools that 
 allow to be scripted. Examples are the wide category of "notebooks" 
-such as [Jupyter](http://jupter.org), 
+such as [Jupyter](http://jupyter.org), 
 [Zeppelin](http://zeppelin.apache.org/), 
 [Beaker](http://beakernotebook.com/), among others. For an example of 
 an experiment using a notebook, see 
