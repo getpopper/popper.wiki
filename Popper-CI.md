@@ -127,3 +127,13 @@ status is `GOLD`, the status of all validations is `PASS`. When the
 experiment runs correctly but one or more validations fail 
 (experiment's status is `PASS`), the status of one or more validations 
 is `FAIL`.
+
+## Assumptions on experiments
+
+  * only bash, git and docker are currently available.
+  * repos and submodules are public and using `https` URLs.
+  * scripts don't use `sudo`.
+  * cannot use `-t` or `-i` when invoking `docker run`.
+  * ssh key is available via an ssh agent (`SSH_AUTH_SOCK` variable 
+    pointing to socket file).
+  * other secrets are available via environment variables
